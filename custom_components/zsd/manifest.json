@@ -1,0 +1,9 @@
+{
+  "domain": "zsd",
+  "name": "ЗСД Санкт-Петербург",
+  "version": "0.1.0",
+  "config_flow": true,
+  "documentation": "https://cabinet.nch-spb.com/",
+  "iot_class": "cloud_polling",
+  "requirements": ["beautifulsoup4>=4.12.0"]
+}

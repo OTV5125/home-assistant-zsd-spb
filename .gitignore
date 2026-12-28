@@ -1,0 +1,29 @@
+# Local Python and IDE files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+
+# Local secrets, captured account data, and Home Assistant storage
+.env
+.env.*
+*.har
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+cookies*.txt
+secrets.yaml
+.storage/
+*.db
+*.db-*
+
+# PyCharm's unrelated starter script
+/main.py
